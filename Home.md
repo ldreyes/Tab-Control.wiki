@@ -1,4 +1,4 @@
-* #Welcome to the Tab-Control wiki!
+Welcome to the Tab-Control wiki!
 
 ##GOAL:
 * preview tab
