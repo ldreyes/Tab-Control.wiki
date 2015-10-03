@@ -10,6 +10,7 @@ Welcome to the Tab-Control wiki!
  - auto focus search - completed
  - up or down
  - enter to open the tab
+ - delete to remove the tab
 
 ##BUGS:
 * fix another tab opening - fixed
