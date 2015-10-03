@@ -6,10 +6,10 @@
 * search tab - completed
 * show the icon instead of dots
 * shortcut
-** open without clicking the icon - completed: need to go to chrome://extension and go to "Keyboard Shortcut" on the button right (need manually add it)
-** auto focus search - completed
-** up or down
-** enter to open the tab
+ - open without clicking the icon - completed: need to go to chrome://extension and go to "Keyboard Shortcut" on the button right (need manually add it)
+ - auto focus search - completed
+ - up or down
+ - enter to open the tab
 
 ##BUGS:
 * fix another tab opening - fixed
