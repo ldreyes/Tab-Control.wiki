@@ -13,4 +13,5 @@
 
 ##BUGS:
 * fix another tab opening - fixed
-* sometimes, window does not open properly
+* sometimes, window does not open properly 
+* window height should dynamically update
