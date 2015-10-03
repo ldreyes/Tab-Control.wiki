@@ -2,14 +2,15 @@
 
 ##GOAL:
 * preview tab
-* search tab
+** command or button to toggle? or not necessary 
+* search tab - completed
 * show the icon instead of dots
 * shortcut
-* open without clicking the icon
-* auto focus search
-* up or down
-* enter to open the tab
+** open without clicking the icon - completed: need to go to chrome://extension and go to "Keyboard Shortcut" on the button right (need manually add it)
+** auto focus search - completed
+** up or down
+** enter to open the tab
 
 ##BUGS:
-* fix another tab opening
+* fix another tab opening - fixed
 * sometimes, window does not open properly
