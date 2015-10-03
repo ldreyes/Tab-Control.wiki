@@ -2,7 +2,7 @@
 
 ##GOAL:
 * preview tab
-** command or button to toggle? or not necessary 
+ - command or button to toggle? or not necessary 
 * search tab - completed
 * show the icon instead of dots
 * shortcut
