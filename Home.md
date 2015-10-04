@@ -16,3 +16,4 @@ Welcome to the Tab-Control wiki!
 * sometimes, window does not open properly 
 * window height should dynamically update
 * enter only works when on diff window
+* clicking only works on string, not the entire box
