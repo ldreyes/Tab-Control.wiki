@@ -11,6 +11,9 @@ Welcome to the Tab-Control wiki!
  - up or down - completed
  - enter to open the tab - completed
 
+##To be implemented:
+- dynamically adjust the height of the popup
+
 ##BUGS:
 * fix another tab opening - fixed
 * sometimes, window does not open properly  - (?)
