@@ -15,3 +15,4 @@ Welcome to the Tab-Control wiki!
 * fix another tab opening - fixed
 * sometimes, window does not open properly 
 * window height should dynamically update
+* enter only works when on diff window
