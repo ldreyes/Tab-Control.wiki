@@ -1,19 +1,19 @@
 Welcome to the Tab-Control wiki!
 
 ##GOAL:
-* preview tab
+* preview tab - not implementing
  - command or button to toggle? or not necessary 
 * search tab - completed
-* show the icon instead of dots
+* show the icon instead of dots - completed
 * shortcut
  - open without clicking the icon - completed: need to go to chrome://extension and go to "Keyboard Shortcut" on the button right (need manually add it)
  - auto focus search - completed
- - up or down
- - enter to open the tab
+ - up or down - completed
+ - enter to open the tab - completed
 
 ##BUGS:
 * fix another tab opening - fixed
-* sometimes, window does not open properly 
+* sometimes, window does not open properly  - (?)
 * window height should dynamically update
-* enter only works when on diff window
-* clicking only works on string, not the entire box
+* enter only works when on diff window - fixed
+* clicking only works on string, not the entire box - fixed
